@@ -1,0 +1,37 @@
+<div class="signup-container">
+
+    <h1>Zenith Bank</h1>
+
+    <h2>Create Account</h2>
+
+    <input
+        type="text"
+        placeholder="Full Name"
+        [(ngModel)]="fullname"
+    >
+
+    <input
+        type="email"
+        placeholder="Email"
+        [(ngModel)]="email"
+    >
+
+    <input
+        type="password"
+        placeholder="Password"
+        [(ngModel)]="password"
+    >
+
+    <input
+        type="password"
+        placeholder="Confirm Password"
+        [(ngModel)]="confirmpassword"
+    >
+
+    <button (click)="signup()">
+        SIGN UP
+    </button>
+
+</div>
+
+

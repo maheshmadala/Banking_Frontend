@@ -1,0 +1,119 @@
+<h2> Create Account</h2>
+<input
+  type="text"
+  [(ngModel)]="fullName"
+  placeholder="Full Name">
+  <br><br>
+<input
+  type="email"
+  [(ngModel)]="email"
+  placeholder="Email">
+  <br><br>
+<input
+  type="text"
+  [(ngModel)]="phone"
+  placeholder="Phone">
+  <br><br>
+<input
+  type="text"
+  [(ngModel)]="city"
+  placeholder="City">
+  <br><br>
+<input
+  type="text"
+  [(ngModel)]="accountType"
+  placeholder="Account Type">
+  <br><br>
+<input
+  type="number"
+  [(ngModel)]="balance"
+  placeholder=" Balance">
+  <br><br>
+<input
+  type="password"
+  [(ngModel)]="password"
+  placeholder="Password">
+  <br><br>
+<button (click)="createAccount()">
+  Create Account
+</button>
+<hr>
+
+<h1>Banking System</h1>
+
+
+<h2>Accounts List</h2>
+
+{{accounts.length}}
+
+<table class="table table-bordered table-striped">
+
+  <tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Balance</th>
+    
+    <th>Deposit</th>
+    <th>Withdraw</th>
+    <th>Transfer</th>
+  </tr>
+
+  <tr *ngFor="let acc of accounts">
+
+    <td>{{acc.accId}}</td>
+
+    <td>{{acc.accountHolderName}}</td>
+
+    <td>{{acc.balance}}</td>
+
+   <td>
+
+      <input
+        type="number"
+        [(ngModel)]="acc.depositAmount"
+        placeholder="Deposit Amount"
+        class="form-control mb-2">
+
+      <button class="btn btn-success w-100"
+      (click)="depositMoney(acc)">
+        Deposit
+      </button>
+   </td>
+
+    <td>
+      <input
+        type="number"
+        [(ngModel)]="acc.withdrawAmount"
+        placeholder="Withdraw Amount"
+        class="form-control mb-2">
+
+      <button class="btn btn-danger w-100"
+      (click)="withdrawMoney(acc)">
+        Withdraw
+      </button>
+
+    </td>
+    <td>
+
+  <input
+    type="number"
+    [(ngModel)]="acc.transferAccountId"
+    placeholder="Receiver ID"
+    class="form-control mb-2">
+
+  <input
+    type="number"
+    [(ngModel)]="acc.transferAmount"
+    placeholder="Amount"
+    class="form-control mb-2">
+
+  <button class="btn btn-primary w-100"
+  (click)="transferMoney(acc)">
+    Transfer
+  </button>
+
+</td>
+
+  </tr>
+
+</table>

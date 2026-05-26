@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cmd /c \"cd /d d:\\\\projects && npx --yes @angular/cli new zenith-bank --routing true --style css --skip-tests true --skip-install true\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}

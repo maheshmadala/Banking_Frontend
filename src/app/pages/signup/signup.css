@@ -1,0 +1,39 @@
+.signup-container{
+    background:black;
+    width: 450px;
+    margin: auto;
+    margin-top: 50px;
+    padding: 20px;
+    border-radius: 10px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+}
+
+h1{
+    color:white;
+    font-size:45px;
+}
+
+h2{
+    color:white;
+}
+
+input{
+    width:300px;
+    padding:12px;
+    border:none;
+    border-radius:5px;
+}
+
+button{
+    width:320px;
+    padding:12px;
+    border:none;
+    border-radius:5px;
+    font-weight:bold;
+    cursor:pointer;
+}

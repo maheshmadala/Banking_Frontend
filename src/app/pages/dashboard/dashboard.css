@@ -1,0 +1,166 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+/* Main Container */
+
+.mobile-container{
+    width:360px;
+    min-height:100vh;
+    background:white;
+    margin:20px auto;
+    border-radius:20px;
+    padding:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+/* Navbar */
+
+.topbar{
+    height:70px;
+    background:black;
+    border-radius:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 20px;
+    color:white;
+}
+
+.logo{
+    font-size:40px;
+    font-weight:bold;
+}
+
+.menu-icon,
+.notification{
+    font-size:22px;
+    cursor:pointer;
+}
+
+/* Greeting */
+
+.greeting-section{
+    margin-top:30px;
+}
+
+.greeting-section h1{
+    font-size:40px;
+    font-weight:bold;
+}
+
+/* Balance Card */
+
+.balance-card{
+    background:black;
+    color:white;
+    padding:20px;
+    border-radius:15px;
+    margin-top:25px;
+}
+
+.balance-card p{
+    font-size:18px;
+}
+
+.balance-card h2{
+    margin-top:10px;
+    font-size:42px;
+}
+
+/* Account Card */
+
+.account-card{
+    position:relative;
+    background:white;
+    margin-top:25px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.card-header h2{
+    font-size:30px;
+}
+
+.card-header p{
+    color:gray;
+    margin-top:5px;
+}
+
+.menu-dots{
+    font-size:25px;
+    cursor:pointer;
+}
+
+/* Dropdown Menu */
+
+.dropdown-menu{
+    position:absolute;
+    top:60px;
+    right:20px;
+    width:140px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+    padding:10px 0;
+}
+
+.dropdown-menu p{
+    padding:12px 15px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.dropdown-menu p:hover{
+    background:#f2f2f2;
+}
+
+.amount{
+    margin-top:20px;
+    font-size:38px;
+    font-weight:bold;
+}
+
+/* Bottom Section */
+
+.bottom-section{
+    margin-top:50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+}
+
+.bottom-section p{
+    font-size:20px;
+}
+
+.add-btn{
+    width:65px;
+    height:65px;
+    border:none;
+    border-radius:50%;
+    background:black;
+    color:white;
+    font-size:35px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.add-btn:hover{
+    transform:scale(1.1);
+}
